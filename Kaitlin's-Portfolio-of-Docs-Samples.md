@@ -7,3 +7,5 @@ Here is my documentation
 --- | --- | ---
 
 ![This is a deer.](https://github.com/kaitlinmannings/user-assistance-kmannings/blob/main/IMG_3554.jpg)
+
+[kchapman0359@gmail.com](mailto:kchapman0359@gmail.com)
